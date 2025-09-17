@@ -1,0 +1,143 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Libertinus Sans", sans-serif;
+}
+   
+
+.logoimg{
+margin-left: 60px;
+
+}
+
+ header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+ }
+ header ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 0 16px;
+    
+ }
+ header ul :last-child{
+    margin-right: 0;
+ }
+ header ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 0 22px;
+    display: inline-block;
+    transition: all ease 0.3s;
+    font-size: 18px;
+ }
+ header ul li a:hover{
+    color: red;
+ }
+ header ul.dropdown{
+    position: absolute;
+    width:20px;
+    color:black ;
+    margin-top: -50px;
+    opacity: 0;
+    z-index: -999;
+    transition: all ease 0.5s;}
+
+ header ul li:hover .dropdown{
+    z-index: 99;
+    opacity: 1;
+    margin-top: 0;
+ }
+section{
+   height: 500px;
+}
+.btn1{
+   margin-left: 140px;
+}
+.atag{
+   text-decoration: solid;
+   list-style: none;
+}
+.atag:hover{
+   color: red;
+}
+ footer {
+      background-color: #333;   /* Dark background */
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer .social-icons {
+      margin-bottom: 20px;
+    }
+
+    footer .social-icons a {
+      color: white;
+      font-size: 24px;
+      margin: 0 15px;
+      transition: color 0.3s;
+    }
+
+    footer .social-icons a:hover {
+      color: #e63946; /* Red hover effect */
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    footer ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    footer ul li a:hover {
+      color: #e63946;
+    }
+
+    footer p {
+      font-size: 14px;
+      margin: 8px 0;
+      color: #ddd;
+    }
+
+    footer .phone {
+      color: #e63946;
+      font-weight: bold;
+    }
+
+    footer .copyright {
+      color: #aaa;
+      margin-top: 10px;
+    }
+
+    /* Back to Top button */
+    .back-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #006d77;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background 0.3s;
+    }
+
+    .back-to-top:hover {
+      background-color: #004d4d;
+    }
